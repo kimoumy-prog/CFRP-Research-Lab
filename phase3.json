@@ -1,0 +1,6 @@
+{
+ "seeds":[37,71,113], "cap":400, "k":3, "version":"v1",
+ "event":["amplitude_uV","duration_us","rise_us","Counts","energy_eu","rms_uV"],
+ "window":["hits_per_s","eu_per_s","amp_p50_uV","amp_spread_uV"],
+ "neighbors":15, "trees":64, "tail":0.99
+}

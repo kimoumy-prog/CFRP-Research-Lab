@@ -1,0 +1,74 @@
+{
+  "CFRP_R05_01.pridb": {
+    "bytes": 17408000,
+    "sha256": "961574d9c1fb791894077c8ee8ee31ba3e2487a6a24dced3087208385086b89a"
+  },
+  "CFRP_R05_01.vaex": {
+    "bytes": 23479,
+    "sha256": "ebfd0137f2bbd308c04e56e6c7cbdd890d9b2bb526705d6e541341076ba91cd8"
+  },
+  "CFRP_R05_02.pridb": {
+    "bytes": 14229504,
+    "sha256": "46fcafbb8cd6c7f76ccb221253a5b111d0557dbdd0853f4a60aeaba22d0dd467"
+  },
+  "CFRP_R05_03.pridb": {
+    "bytes": 2785280,
+    "sha256": "fd8137ea21b83c1935ca479d228b8c635dfe7737dd334ca30214ad08487d7216"
+  },
+  "CFRP_R05_04.pridb": {
+    "bytes": 8830976,
+    "sha256": "9531c0cd7c4131c2972aacc8481f85e312a630986e8e0fca0d5a8d7ac5faa0f9"
+  },
+  "CFRP_R05_05.pridb": {
+    "bytes": 12099584,
+    "sha256": "50b27eed6ebbab956101487a0231080ce1412fc03db696d62a2c2b9e1349b0eb"
+  },
+  "CFRP_R05_06.pridb": {
+    "bytes": 180224,
+    "sha256": "461b670a24f886720bb92c1bf50afa0e0a6f7e3af6ce094440d7d69425313066"
+  },
+  "CFRP_R05_07.pridb": {
+    "bytes": 7979008,
+    "sha256": "647e385600789d6faa5d9a198cef0ab42d99a690674c1ca73dbf3b6f8cff529d"
+  },
+  "CFRP_R05_08.pridb": {
+    "bytes": 20127744,
+    "sha256": "e2b55ee4f06562af69fabd6649dad9cf74a63b7cd0e0922ad7044a0c1403f166"
+  },
+  "CFRP_r05_09.pridb": {
+    "bytes": 62644224,
+    "sha256": "b1306d94a6d1e3d4e783fb52f2fcb1b12b980cd9359f45e330c5ed25780d1d00"
+  },
+  "CFRP_r05_10.pridb": {
+    "bytes": 13443072,
+    "sha256": "5e94765d4246d3d28cb555d0c714e399ef69abf3abdb4668ffcd069fef58f18e"
+  },
+  "CFRP_R05_11.pridb": {
+    "bytes": 9371648,
+    "sha256": "89f273b49c5234188698b7397d8f708a1bbaaf49b588e6b780ba5d6240854115"
+  },
+  "CFRP_r05_12.pridb": {
+    "bytes": 2195456,
+    "sha256": "9917e7eb62cda70416fac68b04a58c5be14cc587e94be69b67f291b9a6e93f6c"
+  },
+  "CFRP_R05_13.pridb": {
+    "bytes": 11091968,
+    "sha256": "5057503f40751e4d5fb4fd66e557f19a707be6c28254cecb5d6d1b1fe3b7b7f4"
+  },
+  "CFRP_r05_14.pridb": {
+    "bytes": 139264,
+    "sha256": "935024731ddbec2a485d37e66e9f839991d3e79a1ccdecd3dfbd0c70e754eea8"
+  },
+  "CFRP_r05_15.pridb": {
+    "bytes": 10141696,
+    "sha256": "dc7d1a78d8078d7cab2fe7c1b512d8a6bfe56911f22c5b547e829304a9c8d1f3"
+  },
+  "CFRP_r05_16.pridb": {
+    "bytes": 876544,
+    "sha256": "c040d92b8df21502f5b0732ad93bed6edb6025c4c6c98fe0776603ddf784dbd2"
+  },
+  "CFRp_r05_1_45_1.pridb": {
+    "bytes": 7553024,
+    "sha256": "0cff5972731c5cb54ab28b29a4403bcc3caba10995f8d675c7f61a664ff4c015"
+  }
+}

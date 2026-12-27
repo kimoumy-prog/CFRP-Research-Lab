@@ -1,0 +1,10 @@
+numpy<3
+pandas<3
+scipy
+matplotlib
+seaborn
+jupyter
+scikit-learn
+pytest
+vallenae
+defusedxml
