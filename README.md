@@ -1,5 +1,7 @@
 # CFRP Research Lab
 
+[Download the scientific and technical guide (French, PDF, 17 pages)](https://raw.githubusercontent.com/kimoumy-prog/CFRP-Research-Lab/main/docs/CFRP_Research_Lab_Maitrise_Scientifique.pdf)
+
 **v1.1.0 · Aerospace materials research · Apache-2.0 original code**
 
 [Open the interactive demo](https://kimoumy-prog.github.io/CFRP-Research-Lab/) · [Download v1.1.0](https://github.com/kimoumy-prog/CFRP-Research-Lab/releases/tag/v1.1.0) · [Source repository](https://github.com/kimoumy-prog/CFRP-Research-Lab) · [Build checks](https://github.com/kimoumy-prog/CFRP-Research-Lab/actions)

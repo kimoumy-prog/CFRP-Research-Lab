@@ -61,6 +61,14 @@ def run(p):
         if i==4:
             page.get_by_role('button',name='UMAP').click()
         snap(name)
+        if name=='library':
+            link=page.locator('a[download$=".pdf"]')
+            assert link.get_attribute('href')==page.locator('a[lang="fr"][target="_blank"]').get_attribute('href')
+            with page.expect_download() as pending:
+                link.click()
+            pdf=pending.value
+            assert pdf.suggested_filename=='CFRP_Research_Lab_Maitrise_Scientifique.pdf'
+            assert pdf.path().read_bytes()==(ROOT/'docs'/pdf.suggested_filename).read_bytes()
         if i==0:
             for preset in ['Performance','Cinematic','2D','Balanced']:
                 page.get_by_label('Graphics').select_option(preset)

@@ -8,6 +8,8 @@ from verify_public import ROOT, SITE, forbidden, run
 def archive():
     run()
     paths={}
+    guide='docs/CFRP_Research_Lab_Maitrise_Scientifique.pdf'
+    paths[guide]=ROOT/guide
     for pat in ['*.md','LICENSE','CITATION.cff','.gitignore','requirements*.txt','phase3.json',
                 'Launch-CFRP-Lab.cmd','browser_check.py','verify_public.py','package_source.py',
                 '.github/workflows/verify.yml','src/*.py','tests/*.py','docs/*.md',

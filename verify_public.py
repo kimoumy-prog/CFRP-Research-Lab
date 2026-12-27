@@ -29,6 +29,10 @@ def run():
     assert len((DATA/'events.csv').read_text().splitlines())==6105
     assert sum(len(json.loads(p.read_text())) for p in (DATA/'monitor').glob('*.json'))==5147
     hashes={}
+    guide='CFRP_Research_Lab_Maitrise_Scientifique'
+    copies=list(SITE.glob('assets/'+guide+'-*.pdf'))
+    assert len(copies)==1 and copies[0].read_bytes()==(ROOT/'docs'/(guide+'.pdf')).read_bytes()
+    allowed.add(copies[0].relative_to(SITE).as_posix())
     for p in sorted(SITE.rglob('*')):
         if p.is_symlink():raise ValueError(p)
         if not p.is_file():continue
