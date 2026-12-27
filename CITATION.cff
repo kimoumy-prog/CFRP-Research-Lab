@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Cite this software and the experimental dataset separately."
+title: "CFRP Research Lab"
+version: "1.0.0"
+type: software
+authors:
+  - name: "CFRP Research Lab contributors"
+license: Apache-2.0
+references:
+  - type: data
+    title: "Fatigue behavior of CFRP thin-walled tubes: an experimental study with damage analysis based on the acoustic signals"
+    authors:
+      - family-names: Duda
+        given-names: Szymon
+    doi: "10.5281/zenodo.14776947"
+    year: 2025
+  - type: article
+    title: "Multiaxial Fatigue Behavior of CFRP Thin-Walled Tubes: An Experimental Study with Analysis of the Acoustic Signals"
+    journal: Polymers
+    authors:
+      - {family-names: Duda, given-names: Szymon}
+      - {family-names: Smolnicki, given-names: Michał}
+      - {family-names: Zielonka, given-names: Paweł}
+      - {family-names: Stabla, given-names: Paweł}
+      - {family-names: Lesiuk, given-names: Grzegorz}
+    doi: "10.3390/polym17192701"
+    year: 2025
