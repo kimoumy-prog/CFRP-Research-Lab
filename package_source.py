@@ -11,7 +11,7 @@ def archive():
     for pat in ['*.md','LICENSE','CITATION.cff','.gitignore','requirements*.txt','phase3.json',
                 'Launch-CFRP-Lab.cmd','browser_check.py','verify_public.py','package_source.py',
                 '.github/workflows/verify.yml','src/*.py','tests/*.py','docs/*.md',
-                'docs/screenshots/*.png','docs/static-screenshots/*.png','reports/*.md','reports/inventory.json',
+                'docs/screenshots/*.png','docs/static-screenshots/*.png','docs/public-screenshots/*.png','reports/*.md','reports/inventory.json',
                 'web/*.ts','web/*.tsx','web/*.css','web/index.html','web/package.json',
                 'web/package-lock.json','web/tsconfig.json']:
         for f in ROOT.glob(pat):

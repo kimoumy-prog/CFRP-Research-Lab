@@ -1,6 +1,8 @@
 # CFRP Research Lab
 
-**v1.0.0 · Local research software · Apache-2.0 original code**
+**v1.0.0 · Aerospace materials research · Apache-2.0 original code**
+
+[Open the interactive demo](https://kimoumy-prog.github.io/CFRP-Research-Lab/) · [Download v1.0.0](https://github.com/kimoumy-prog/CFRP-Research-Lab/releases/tag/v1.0.0) · [Source repository](https://github.com/kimoumy-prog/CFRP-Research-Lab) · [Build checks](https://github.com/kimoumy-prog/CFRP-Research-Lab/actions)
 
 Explore acoustic emissions from multiaxial fatigue experiments on filament-wound carbon-fiber tubes. Follow a point in a projection back to a database record, compare acquisitions and examine the evidence behind unusual observations.
 
@@ -24,7 +26,7 @@ We analyzed 1,084,751 channel hits from 17 Vallen databases spanning 19 marker-b
 | Recorded monitoring | All 19 intervals | All 19 intervals |
 | Calculations | Offline scientific scripts and local queries | Browser filtering of precomputed results |
 
-No hosted instance is implied. On a prepared Windows installation, double-click [Launch-CFRP-Lab.cmd](Launch-CFRP-Lab.cmd). Keep the console open and visit http://127.0.0.1:8741. Use Ctrl+C to stop. No subscription, GPU or cloud API is required.
+The [public demo](https://kimoumy-prog.github.io/CFRP-Research-Lab/) runs entirely in the browser using precomputed results. For the full laboratory on a prepared Windows installation, double-click [Launch-CFRP-Lab.cmd](Launch-CFRP-Lab.cmd). Keep the console open and visit http://127.0.0.1:8741. Use Ctrl+C to stop. No subscription, GPU or cloud API is required.
 
 ## Screenshots
 
@@ -120,6 +122,7 @@ node $npm --prefix web run build
 node $npm --prefix web run demo
 & $python browser_check.py
 & $python browser_check.py --static
+& $python browser_check.py --public
 & $python -m src.launch_lab
 ```
 

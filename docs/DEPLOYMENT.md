@@ -1,6 +1,6 @@
 # Zero-cost deployment review • 27 December 2026
 
-No service was provisioned. No content was uploaded. The owner must separately approve any remote publication, repository creation, workflow run or deployment. No paid feature, card, free trial or subscription is part of these instructions.
+The owner authorized publication to [kimoumy-prog/CFRP-Research-Lab](https://github.com/kimoumy-prog/CFRP-Research-Lab). [GitHub Pages](https://kimoumy-prog.github.io/CFRP-Research-Lab/) serves the root of the separate gh-pages branch over HTTPS. The Python service stays local. No paid feature, card, free trial or subscription was used.
 
 | Choice | Capabilities and constraints | Decision |
 |---|---|---|

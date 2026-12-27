@@ -5,16 +5,14 @@ import sys
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-import uvicorn
 from playwright.sync_api import sync_playwright
-from src.lab_api import app, ROOT
-
-STATIC = '--static' in sys.argv
+ROOT = Path(__file__).resolve().parent
+PUBLIC = '--public' in sys.argv
+STATIC = PUBLIC or '--static' in sys.argv
 FIREFOX = '--firefox' in sys.argv
-OUT = ROOT/'docs'/('static-screenshots' if STATIC else 'screenshots')
+OUT = ROOT/'docs'/('public-screenshots' if PUBLIC else 'static-screenshots' if STATIC else 'screenshots')
 OUT.mkdir(parents=True,exist_ok=True)
 names = ['overview','composite','rig','events','signatures','review','replay','validation','library']
-server = uvicorn.Server(uvicorn.Config(app,host='127.0.0.1',port=8742,log_level='warning'))
 
 
 def run(p):
@@ -22,11 +20,12 @@ def run(p):
     page = browser.new_page(viewport={'width':1440,'height':960})
     errors=[]
     page.on('pageerror',lambda e:errors.append(str(e)))
-    page.set_default_timeout(30000)
+    page.set_default_timeout(60000 if PUBLIC else 30000)
     page.on('response',lambda r:errors.append(r.url) if r.status>=400 or (STATIC and '/api/' in r.url) else None)
     if FIREFOX:
         page.add_init_script("localStorage.graphics='2D'")
-    page.goto('http://127.0.0.1:8743/pages/' if STATIC else 'http://127.0.0.1:8742/')
+    page.goto('https://kimoumy-prog.github.io/CFRP-Research-Lab/' if PUBLIC else
+              'http://127.0.0.1:8743/pages/' if STATIC else 'http://127.0.0.1:8742/')
     if FIREFOX:
         page.locator('.kpis').wait_for()
         for i in range(9):
@@ -108,6 +107,10 @@ def run(p):
 
 
 if __name__=='__main__':
+    if PUBLIC:
+        with sync_playwright() as p:
+            run(p)
+        sys.exit()
     if STATIC:
         class Handler(SimpleHTTPRequestHandler):
             def log_message(self,*args): pass
@@ -122,6 +125,9 @@ if __name__=='__main__':
             finally:
                 static.shutdown()
         sys.exit()
+    import uvicorn
+    from src.lab_api import app
+    server=uvicorn.Server(uvicorn.Config(app,host='127.0.0.1',port=8742,log_level='warning'))
     t=threading.Thread(target=server.run,daemon=True)
     t.start()
     try:

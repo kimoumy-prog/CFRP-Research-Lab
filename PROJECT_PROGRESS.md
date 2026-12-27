@@ -1,5 +1,9 @@
 # CFRP Research Lab • project progress
 
+## Phase 6 • publication resumed
+
+Local GitHub CLI authenticated the authorized owner. The [public site](https://kimoumy-prog.github.io/CFRP-Research-Lab/) passed Edge desktop and mobile viewport checks and Firefox 2D navigation. GitHub Actions confirmed both builds and Pages deployment. The earlier authentication hold is resolved.
+
 ## Phase 6 • 27 December 2026
 
 [Publication checks](reports/PHASE6_PUBLICATION_CHECK.md) matched the original Zenodo archive and all 18 member hashes. Local regression and browser checks passed. Public release stopped before any remote write because the authenticated owner did not match the authorized destination. The Pillow advisory remains open.

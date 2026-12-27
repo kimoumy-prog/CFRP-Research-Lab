@@ -1,10 +1,10 @@
 # Changelog
 
-## 1.0.0 • 2026-12-27 • prepared locally
+## 1.0.0 • 2026-12-27
 
 - Verified the offline site at a nested path in Edge and in Firefox 2D.
 - Added the original-code Apache-2.0 license, separate data register, English abstract, verification reports and reproducible packaging.
-- Restricted the public bundle to selected outputs and sample records. No remote release or tag has been created.
+- Restricted the public bundle to selected outputs and sample records. [View the demonstration](https://kimoumy-prog.github.io/CFRP-Research-Lab/).
 
 ## 1.0.0-rc.1 • local candidate • 2026-12-25
 

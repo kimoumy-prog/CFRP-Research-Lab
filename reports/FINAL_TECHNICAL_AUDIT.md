@@ -20,4 +20,4 @@ Edge 159.0.4402.78 passed browser_check.py on FastAPI and on the static site ser
 
 ## Decision
 
-The static artifact is suitable for offline review. No remote release has been authorized. A clean advisory report for the full scientific environment is still unavailable.
+The subsequent Phase 6 authorization covered the public source and the static artifact. A clean advisory report for the full scientific environment is still unavailable. The local service remains excluded from deployment.

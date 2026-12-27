@@ -1,6 +1,6 @@
 # Publication gate • 1.0.0
 
-**Decision: ready for local release review. Public posting remains on hold.**
+**Decision: public source and static demonstration approved.** The scientific backend remains local. See the [publication checks](PHASE6_PUBLICATION_CHECK.md).
 
 | Gate | Evidence and status |
 |---|---|
@@ -10,8 +10,8 @@
 | Rights | Owner selected Apache-2.0 for original code. CC0 dataset and CC BY 4.0 paper recorded separately. Phase 6 verified archive membership and all 18 SHA-256 hashes. |
 | Confidentiality | Use only reviewed release archives. Never stage the workspace wholesale. Review the SHA-256 file list and confirm that intentionally published sample identifiers are acceptable. |
 | Cost | No subscription or paid hosting. Static GitHub Pages is conditional on an approved public repository. Full service remains local. |
-| Authorization | Conditional approval for kimoumy-prog/CFRP-Research-Lab only. Authenticated account mismatch stopped publication. |
+| Authorization | Local GitHub CLI confirmed kimoumy-prog and administrative access to the authorized public repository. |
 
-Before a public launch verify authenticated owner and repository management permissions, review the residual Pillow advisory, isolate affected tooling and repeat scans. A version string is not a signed Git tag. No Git metadata was available for a history audit.
+The Pages site contains no Python environment. Recheck the residual Pillow advisory before any new scientific installation. The public repository starts at the reviewed snapshot and does not include the private working tree.
 
 See [technical audit](FINAL_TECHNICAL_AUDIT.md), [reproduction](REPRODUCIBILITY_REPORT.md), [data register](../DATA_LICENSE.md) and [hosting comparison](../docs/DEPLOYMENT.md).
