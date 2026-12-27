@@ -1,0 +1,58 @@
+/* Graphite & Copper • engraved details and photographic material studies */
+:root{--paper:#fff4e1;--copper:#eb995d;--foil:linear-gradient(106deg,#bc7145,#ffce9f 45%,#d48754 90%);--serif:Georgia,'Times New Roman',serif}
+body{background:radial-gradient(ellipse at 65% 0,#1a1816,transparent 54%),#101010;min-height:100vh}
+::selection{color:#1a1009;background:#f4bc87}
+nav{background:linear-gradient(158deg,#1e1b19 0,#121211 42%);border-right:1px solid #342d28}
+.logo{gap:10px;font-size:23px;letter-spacing:.14em;margin-bottom:26px}
+.logo small{color:#d3b694;letter-spacing:.17em;margin-top:5px}
+nav>small{letter-spacing:.22em;color:#b5a18b}
+nav button{font-weight:550;transition:background .24s,color .24s}
+nav button[aria-current]{border:1px solid #533c2c;border-left:2px solid #e69761;color:#ffbf8c;background:linear-gradient(100deg,#3c2a1e,#241e19)}
+.top{height:58px;background:#121211aa}.version{padding-right:18px;border-right:1px solid #52483c;color:#cda27b}
+.live:before{border-radius:0;transform:rotate(45deg);box-shadow:0 0 0 3px #e0a67420}
+.edition{font-size:12px;padding:1px 14px;margin-bottom:20px;line-height:1.7;border-left:2px solid #a26a47;color:#c6bbae}
+.edition a{font-weight:700}article{padding-top:21px}
+.heading{margin-bottom:17px}.heading h1{font-weight:570;font-size:27px}.heading small{letter-spacing:.16em}
+.hero,.stage{background:radial-gradient(ellipse at 75% 35%,#72462b66,transparent 46%),linear-gradient(106deg,#1c1b19 0%,#201c18 43%,#342319 81%,#171614);border-color:#594333}
+.stage{background:radial-gradient(ellipse at 52% 46%,#60412c,#231f1b 60%,#151413)}
+.hero:before,.stage:before{background:repeating-linear-gradient(135deg,#fff1d705 0 1px,transparent 1px 5px);mask-image:linear-gradient(90deg,transparent 5%,black 80%)}
+.hero:after,.stage:after{content:"";position:absolute;pointer-events:none;inset:0;border-radius:5px;box-shadow:inset 0 1px 0 #fed5a71c;background:linear-gradient(90deg,#efa769,transparent 55%) top left/45% 1px no-repeat}
+.dial{position:absolute;top:50%;left:50%;height:115%;max-width:100%;transform:translate(-50%,-50%);color:#dfb88b65;pointer-events:none}
+.art{left:46%}.art .model{filter:drop-shadow(5px 20px 10px #08060588)}
+.art small,.stage>small{color:#e6c8a5;background:#17130faf;padding:6px 10px;letter-spacing:.12em;border-radius:2px}
+.copy{padding:32px 4%}.copy small{font-size:10px;letter-spacing:.18em;display:flex;align-items:center;gap:10px}
+.copy small:before{content:"";width:26px;height:1px;background:var(--copper)}
+.copy h1{font:normal clamp(32px,3.8vw,68px)/1.01 var(--serif);color:var(--paper);letter-spacing:-.045em;margin:19px 0 0}
+.copy h1 span{font-style:italic;color:#efb785}
+.copy p{font-size:14px;max-width:380px;color:#d1c2b2;line-height:1.65;margin:18px 0 22px}
+button.primary{background:var(--foil);color:#261507;box-shadow:inset 0 1px 0 #fff7;transition:filter .25s}
+button.primary:hover{background:var(--foil);filter:brightness(1.12)}
+button.primary svg{transition:transform .25s}button.primary:hover svg{transform:translate(2px,-2px)}
+.kpis{border:none;gap:1px;background:#40382f;overflow:hidden;outline:1px solid #40382f}
+.kpis a{border:0;background:linear-gradient(112deg,#201f1d,#191918);position:relative}
+.kpis small{letter-spacing:.12em;color:#d3ad8b}
+.kpis strong{font-weight:510;font-variant-numeric:tabular-nums;color:var(--paper)}
+.pane{background:linear-gradient(128deg,#1d1d1c,#181817);border-color:#36332f}
+.pane header{border-bottom:1px solid #38332c;padding-bottom:13px}
+.pane h2{font-size:17px;font-weight:610}
+.pane header small{color:#ceaa84}
+.stack,.stack i{border-radius:1px}
+.source{color:#edaf7d}
+.warn{color:#ffad73}.big{font-family:var(--serif);font-weight:400}
+.deck{background:#1f1a16f7;border:1px solid #80644c;border-radius:6px}
+.gallery img{background:#fff4e3;filter:grayscale(1) sepia(.7) saturate(1.3) hue-rotate(-12deg);transition:filter .4s}
+.gallery img:hover{filter:grayscale(.95) sepia(.5)}
+.markdown h1{font:34px var(--serif)}
+.intro{background:radial-gradient(ellipse at center,#62452d,#141311 70%)}
+.intro:before{content:'';position:absolute;inset:0;pointer-events:none;z-index:1;box-shadow:inset 0 6vh #070707,inset 0 -6vh #070707;background:radial-gradient(ellipse,transparent 37%,#0d0903aa 98%);animation:aperture 1.25s ease-out both}
+.intro>div:nth-child(2){z-index:2;top:9%;text-shadow:0 1px 8px #000}
+.intro>div:nth-child(2) small{color:#f0d5af}
+.intro button{z-index:3;bottom:10%;background:#19140fc9;border-color:#d8ad7e88}
+.reel{position:absolute;inset:auto 4% 10%;z-index:2;height:56px;pointer-events:none}
+.reel span{position:absolute;inset:0 auto auto 0;font:italic clamp(22px,3vw,50px) var(--serif);color:var(--paper);text-shadow:0 2px 12px #000;opacity:0;transform:translateY(7px);transition:opacity .25s,transform .35s}
+.intro[data-shot=air] .reel span:first-child,.intro[data-shot=tube] .reel span:nth-child(2),.intro[data-shot=fiber] .reel span:nth-child(3){opacity:1;transform:none}
+.reel:after{content:"";position:absolute;bottom:-2vh;left:0;height:2px;width:100%;background:var(--foil);transform-origin:left;transform:scaleX(var(--progress,0))}
+@keyframes aperture{from{clip-path:inset(50% 0)}to{clip-path:inset(0)}}
+@media(max-width:1080px){nav{top:58px}}
+@media(max-width:780px){.version{display:none}.copy{padding:24px 22px 4px}.copy h1{font-size:clamp(34px,9.2vw,48px)}.copy p{font-size:13px}.art{left:0;height:262px}.edition{font-size:11px}.heading h1{font-size:24px}.reel{bottom:14%}.intro button{bottom:8%}.reel:after{bottom:-7vh}.art small{bottom:8px;font-size:9px}.kpis small{letter-spacing:.05em}.stage .dial{height:95%}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}

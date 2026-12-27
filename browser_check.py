@@ -20,12 +20,13 @@ def run(p):
     page = browser.new_page(viewport={'width':1440,'height':960})
     errors=[]
     page.on('pageerror',lambda e:errors.append(str(e)))
-    page.set_default_timeout(60000 if PUBLIC else 30000)
+    page.set_default_timeout(60000)
     page.on('response',lambda r:errors.append(r.url) if r.status>=400 or (STATIC and '/api/' in r.url) else None)
     if FIREFOX:
         page.add_init_script("localStorage.graphics='2D'")
     page.goto('https://kimoumy-prog.github.io/CFRP-Research-Lab/' if PUBLIC else
               'http://127.0.0.1:8743/pages/' if STATIC else 'http://127.0.0.1:8742/')
+    assert page.evaluate("getComputedStyle(document.documentElement).getPropertyValue('--a').trim()") == '#f0a572'
     if FIREFOX:
         page.locator('.kpis').wait_for()
         for i in range(9):
@@ -41,12 +42,15 @@ def run(p):
         page.wait_for_timeout(750)
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),key
         assert not page.get_by_text('View unavailable.',exact=False).count()
-        page.screenshot(path=OUT/(key+'.png'),animations='disabled',timeout=45000)
+        page.screenshot(path=OUT/(key+'.png'),animations='allow' if key=='intro' else 'disabled',timeout=45000)
         print(key,flush=True)
     page.locator('.intro canvas').first.wait_for()
+    page.locator('.intro[data-shot=air]').wait_for()
     snap('intro')
     page.evaluate("document.querySelector('.intro button')?.click()")
     page.locator('.art').wait_for()
+    assert page.locator('.art .dial').count()==1
+    assert 'GRAPHITE' in page.locator('.version').text_content()
     if STATIC:
         page.get_by_text('Precomputed demonstration',exact=False).first.wait_for()
     for i,name in enumerate(names):

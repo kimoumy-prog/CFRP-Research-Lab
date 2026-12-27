@@ -1,5 +1,9 @@
 # CFRP Research Lab • project progress
 
+## v1.1.0 · Graphite & Copper
+
+Redesigned the visual identity, interactive plots and 3D sequence for both application builds. Added browser checks for branding and camera timing. All 63 Python tests passed. The analysis pipeline and measurements are unchanged.
+
 ## Phase 6 • publication resumed
 
 Local GitHub CLI authenticated the authorized owner. The [public site](https://kimoumy-prog.github.io/CFRP-Research-Lab/) passed Edge desktop and mobile viewport checks and Firefox 2D navigation. GitHub Actions confirmed both builds and Pages deployment. The earlier authentication hold is resolved.

@@ -1,14 +1,16 @@
 # CFRP Research Lab
 
-**v1.0.0 · Aerospace materials research · Apache-2.0 original code**
+**v1.1.0 · Aerospace materials research · Apache-2.0 original code**
 
-[Open the interactive demo](https://kimoumy-prog.github.io/CFRP-Research-Lab/) · [Download v1.0.0](https://github.com/kimoumy-prog/CFRP-Research-Lab/releases/tag/v1.0.0) · [Source repository](https://github.com/kimoumy-prog/CFRP-Research-Lab) · [Build checks](https://github.com/kimoumy-prog/CFRP-Research-Lab/actions)
+[Open the interactive demo](https://kimoumy-prog.github.io/CFRP-Research-Lab/) · [Download v1.1.0](https://github.com/kimoumy-prog/CFRP-Research-Lab/releases/tag/v1.1.0) · [Source repository](https://github.com/kimoumy-prog/CFRP-Research-Lab) · [Build checks](https://github.com/kimoumy-prog/CFRP-Research-Lab/actions)
 
 Explore acoustic emissions from multiaxial fatigue experiments on filament-wound carbon-fiber tubes. Follow a point in a projection back to a database record, compare acquisitions and examine the evidence behind unusual observations.
 
 [Scientific audit](reports/FINAL_SCIENTIFIC_AUDIT.md) · [Reproducibility](reports/REPRODUCIBILITY_REPORT.md) · [Release status](reports/PUBLICATION_READINESS.md) · [User guide (FR)](docs/USER_GUIDE.md) · [Hosting](docs/DEPLOYMENT.md)
 
 ![Local overview with the procedural tube, measured hit totals and signature distribution](docs/screenshots/overview.png)
+
+**Graphite & Copper** opens with a three-shot sequence that moves from the aircraft to the composite tube and its individual plies. [Opening frame](docs/public-screenshots/intro.png) · [Interactive charts](docs/public-screenshots/signatures.png) · [Mobile view](docs/public-screenshots/mobile.png)
 
 ## Abstract
 

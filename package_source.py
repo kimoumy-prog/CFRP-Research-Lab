@@ -21,7 +21,7 @@ def archive():
         if f.is_file() and rel.parts[0] not in ('assets','index.html'):
             paths['public-snapshot/'+rel.as_posix()]=f
     dest=ROOT/'release'
-    output=dest/'cfrp-source-v1.0.0.zip'
+    output=dest/'cfrp-source-v1.1.0.zip'
     entries={}
     with ZipFile(output,'w') as z:
         for name,f in sorted(paths.items()):

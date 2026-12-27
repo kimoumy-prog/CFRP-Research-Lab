@@ -45,7 +45,7 @@ def run():
                 if forbidden.search(f.read_bytes()):raise ValueError('Review '+str(f))
     dest=ROOT/'release'
     dest.mkdir(exist_ok=True)
-    archive=dest/'cfrp-pages-v1.0.0.zip'
+    archive=dest/'cfrp-pages-v1.1.0.zip'
     with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED) as z:
         for name in hashes:
             info=zipfile.ZipInfo(name,(2026,12,27,0,0,0))

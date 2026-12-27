@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 · Graphite & Copper · 2026-12-27
+
+- Introduced a copper ribbon mark, graphite surfaces, ivory typography and champagne highlights across the desktop and mobile views.
+- Reworked the aircraft lighting, carbon weave and animated laminate separation. The opening titles follow the camera on slower devices.
+- Updated interactive chart colors and added browser checks for the new identity. Scientific values and the original downloadable figures are unchanged.
+
 ## 1.0.0 • 2026-12-27
 
 - Verified the offline site at a nested path in Edge and in Firefox 2D.
